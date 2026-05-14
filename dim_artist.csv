@@ -1,0 +1,732 @@
+artist_id,artist_name
+157,10cc
+224,2Pac
+57,"3 Doors Down"
+287,3JS
+623,"4 Non Blondes"
+375,"5 Seconds of Summer"
+557,a-ha
+447,ABBA
+200,Abel
+478,AC/DC
+143,"Acda en de Munnik"
+29,Adele
+435,Aerosmith
+241,"Agnes Obel"
+323,Air
+613,"Al Stewart"
+131,"Alain Clark"
+374,"Alan Walker"
+18,"Alanis Morissette"
+601,"Alannah Myles"
+184,Alderliefste
+177,"Alderliefste met Ramses Shaffy en Liesbeth List"
+416,"Alice Cooper"
+622,"Alice In Chains"
+83,"Alicia Keys"
+543,Alphaville
+667,"Amanda Marshall"
+426,America
+161,"Amy Macdonald"
+30,"Amy Winehouse"
+91,"Andre Hazes"
+338,"André Hazes Jr."
+652,"Andrea Bocelli"
+227,"Anita Meyer"
+630,"Annie Lennox"
+74,Anouk
+354,"Arcade Fire"
+15,"Arctic Monkeys"
+708,"Aretha Franklin"
+85,Armand
+277,"Armin van Buuren"
+505,"Art Garfunkel"
+244,Avicii
+724,"B.B. King"
+454,"Bachman-Turner Overdrive"
+51,"Backstreet Boys"
+223,"Band Aid"
+530,BAP
+457,"Barbra Streisand"
+455,"Barry Manilow"
+625,"Barry Ryan"
+43,"Barry White"
+283,Bastille
+573,"Beastie Boys"
+152,"Bee Gees"
+698,"Ben E. King"
+252,"Ben Howard"
+153,"Beth Hart"
+502,"Bette Midler"
+50,Beyoncé
+132,"Bill Medley"
+414,"Bill Withers"
+387,"Billie Eilish"
+121,"Billy Joel"
+256,Birdy
+586,Black
+396,"Black Sabbath"
+665,Blackstreet
+315,Blaudzun
+632,"Blind Melon"
+695,blink-182
+23,BLØF
+137,Blondie
+72,Blue
+471,"Blue Öyster Cult"
+158,Blur
+441,"Bob Dylan"
+458,"Bob Marley & The Wailers"
+353,Bökkers
+207,"Bon Jovi"
+499,"Boney M."
+617,"Bonnie Raitt"
+688,"Bonnie Tyler"
+470,Boston
+77,"Boudewijn de Groot"
+331,Brainbox
+100,"Bram Vermeulen"
+551,"Bronski Beat"
+571,"Bruce Hornsby"
+5,"Bruce Springsteen"
+236,"Bruno Mars"
+542,"Bryan Adams"
+673,"Buena Vista Social Club"
+306,Bush
+394,"Calum Scott"
+380,"Calvin Harris"
+379,"Camila Cabello"
+430,"Carly Simon"
+232,"Caro Emerald"
+419,"Carole King"
+408,Carpenters
+677,"Céline Dion"
+668,"Chaka Khan"
+659,"Charles Aznavour"
+228,"Charly Lownoise"
+486,"Cheap Trick"
+296,Chef'Special
+603,Cher
+180,"Chi Coltrane"
+490,CHIC
+407,Chicago
+568,"Chris de Burgh"
+162,"Chris Isaak"
+150,"Chris Rea"
+328,"Chris Stapleton"
+48,"Christina Aguilera"
+729,"Chuck Berry"
+6,"City To City"
+540,Clannad
+225,"Claudia De Breij"
+75,"Claw Boys Claw"
+333,"Cliff Richard & The Drifters"
+597,Clouseau
+234,"Cock Robin"
+17,Coldplay
+656,Coolio
+119,"Counting Crows"
+650,"Crash Test Dummies"
+714,Cream
+397,"Creedence Clearwater Revival"
+728,"Crosby, Stills & Nash"
+401,"Crosby, Stills, Nash & Young"
+567,"Crowded House"
+711,"Cuby & The Blizzards"
+541,"Culture Club"
+409,"Curtis Mayfield"
+312,"Cyndi Lauper"
+93,"Daft Punk"
+133,"Damien Rice"
+509,"Dan Hartman"
+140,"Daniël Lohues"
+382,"Danny Vera"
+185,Darude
+76,"David Bowie"
+249,"David Guetta"
+364,"Davina Michelle"
+13,"De Dijk"
+129,"De Jeugd Van Tegenwoordig"
+208,"De Kast"
+113,"De Poema's"
+278,"De Staat"
+2,"Deep Purple"
+142,Delerium
+535,"Depeche Mode"
+282,"Derek & The Dominos"
+529,"Dexys Midnight Runners"
+235,DI-RECT
+476,"Diana Ross"
+147,Dido
+512,Diesel
+339,"Diggy Dex"
+492,"Dire Straits"
+317,Disturbed
+250,"DJ Paul"
+243,"DJ Paul Elstak"
+55,"Doe Maar"
+446,"Dolly Parton"
+546,"Don Henley"
+412,"Don McLean"
+483,"Donna Summer"
+303,Dotan
+326,"Douwe Bob"
+693,"Dr. Dre"
+433,"Dr. Hook"
+269,"Drs. P"
+524,Drukwerk
+334,"Dua Lipa"
+383,"Duncan Laurence"
+533,"Duran Duran"
+722,"Dusty Springfield"
+425,Eagles
+405,"Earth & Fire"
+366,"Earth, Wind & Fire"
+248,"Ed Sheeran"
+146,"Eddie Vedder"
+350,"Ede Staal"
+579,"Édith Piaf"
+25,Editors
+669,Eels
+49,Elbow
+456,"Electric Light Orchestra"
+511,"Ellen Foley"
+398,"Elton John"
+263,"Elvis Costello"
+566,"Elvis Costello & The Attractions"
+11,"Elvis Presley"
+273,"Emeli Sandé"
+230,"Emerson, Lake & Palmer"
+10,Eminem
+101,Enigma
+341,"Ennio Morricone"
+71,Enya
+330,"Eric Clapton"
+589,"Eros Ramazzotti"
+697,"Etta James"
+565,Europe
+176,Eurythmics
+678,"Eva Cassidy"
+124,Evanescence
+608,Extreme
+600,"Faith No More"
+190,Faithless
+555,Falco
+686,"Fatboy Slim"
+731,"Fats Domino"
+310,Fink
+301,"First Aid Kit"
+508,Fischer-Z
+117,Fish
+459,"Fleetwood Mac"
+391,"Floor Jansen"
+194,"Florence + The Machine"
+165,Focus
+4,"Foo Fighters"
+654,"Fools Garden"
+484,Foreigner
+253,"Foster The People"
+671,"Frank Boeijen"
+556,"Frank Boeijen Groep"
+325,"Frank Sinatra"
+510,"Frank Zappa"
+545,"Frankie Goes To Hollywood"
+367,"Frans Halsema"
+37,"Franz Ferdinand"
+337,"Freddie Mercury"
+663,Fugees
+156,"Gary Jules"
+563,"Gary Moore"
+347,"Gavin James"
+80,"Gé Reinders"
+439,Genesis
+675,"George Baker Selection"
+327,"George Ezra"
+404,"George Harrison"
+356,"George Michael"
+674,"Gerry & The Pacemakers"
+496,"Gerry Rafferty"
+304,"Gigi D'Agostino"
+700,"Gilbert Bécaud"
+418,"Gilbert O'Sullivan"
+442,"Gladys Knight & The Pips"
+635,"Gloria Gaynor"
+52,"Golden Earring"
+135,"Golden Earrings"
+3,Gorillaz
+203,Gorki
+136,Gossip
+245,Gotye
+488,"Grace Jones"
+38,"Green Day"
+332,"Gregory Porter"
+576,"Guns N' Roses"
+34,"Guus Meeuwis"
+651,"Hans De Booij"
+351,"Harry Styles"
+463,Heart
+368,"Helene Fischer"
+681,"Henk Westbroek"
+26,"Herbert Grönemeyer"
+219,"Herman Brood & His Wild Romance"
+569,"Herman van Veen"
+682,Hero
+527,"Het Goede Doel"
+627,"House Of Pain"
+294,Hozier
+481,"Iggy Pop"
+222,"Ike & Tina Turner"
+24,"Ilse DeLange"
+261,"Imagine Dragons"
+258,INXS
+97,IOS
+637,"Iron Butterfly"
+525,"Iron Maiden"
+423,"J.J. Cale"
+385,"Jackson Browne"
+66,"Jacques Brel"
+316,"James Bay"
+46,"James Blunt"
+467,"James Brown"
+707,"James Brown & The Famous Flames"
+406,"James Taylor"
+134,Jamiroquai
+22,"Jan Smit"
+466,"Janis Ian"
+413,"Janis Joplin"
+553,Japan
+199,"Jason Mraz"
+348,"Jason Paige"
+84,JAY-Z
+329,"Jean-Michel Jarre"
+643,"Jeff Buckley"
+87,"Jeff Wayne"
+709,"Jefferson Airplane"
+307,"Jeroen van Koningsbrugge"
+420,"Jethro Tull"
+291,Jewel
+427,"Jim Croce"
+710,"Jimi Hendrix"
+257,"Joe Bonamassa"
+448,"Joe Cocker"
+526,"Joe Jackson"
+138,JOHAN
+438,"John Denver"
+96,"John Farnham"
+581,"John Hiatt"
+171,"John Legend"
+336,"John Lennon"
+88,"John Mayer"
+19,"John Miles"
+54,"Johnny Cash"
+523,"Jon & Vangelis"
+254,"Jonathan Jeremiah"
+189,"Joni Mitchell"
+519,Journey
+226,"Joy Division"
+335,"Justin Bieber"
+20,"Justin Timberlake"
+163,"K's Choice"
+215,"Kaiser Chiefs"
+344,KALEO
+166,Kane
+472,Kansas
+694,"Karin Bloemen"
+493,"Kate Bush"
+206,"Katie Melua"
+154,Kayak
+89,Keane
+264,Kensington
+86,"Kid Rock"
+388,"Killing Joke"
+164,"Kim Wilde"
+94,"Kings of Leon"
+503,KISS
+575,"Klein Orkest"
+285,Kodaline
+683,Korn
+449,Kraftwerk
+127,Krezip
+182,Kyteman
+595,"Labi Siffre"
+237,"Lady Antebellum"
+214,"Lady Gaga"
+262,"Lana Del Rey"
+216,"Lange Frans"
+640,"Laura Pausini"
+371,"Lauren Daigle"
+400,"Led Zeppelin"
+552,"Lee Towers"
+599,"Lenny Kravitz"
+340,"Leonard Cohen"
+684,"Les Poppys"
+585,"Level 42"
+372,"Lewis Capaldi"
+352,"Lex Uiting"
+716,"Liesbeth List"
+197,"Limp Bizkit"
+39,"Linkin Park"
+173,"Lionel Richie"
+680,Liquido
+209,"Lisa Lois"
+462,"Little River Band"
+204,Live
+610,"Living Colour"
+281,"London Grammar"
+290,Lorde
+275,Loreen
+41,"Lou Reed"
+717,"Louis Armstrong"
+363,LP
+465,Lucifer
+393,"Luis Fonsi"
+345,"Lukas Graham"
+436,"Lynyrd Skynyrd"
+319,"Maaike Ouboter"
+102,"Maarten Van Roozendaal"
+266,"Macklemore & Ryan Lewis"
+504,Madness
+179,Madonna
+259,"Maggie MacNeal"
+475,"Manfred Mann's Earth Band"
+81,"Manic Street Preachers"
+612,"Mannenkoor Karrespoor"
+56,"Manu Chao"
+616,"Marc Cohn"
+68,"Marco Borsato"
+646,"Mariah Carey"
+590,"Marianne Rosenberg"
+620,Marillion
+118,"Mark Knopfler"
+79,"Mark Ronson"
+7,"Maroon 5"
+286,"Martin Garrix"
+415,"Marvin Gaye"
+155,"Mary J. Blige"
+205,"Massive Attack"
+233,"Matthias Reim"
+477,"Meat Loaf"
+687,Mecano
+723,Melanie
+588,"Melissa Etheridge"
+660,"Men At Work"
+47,Metallica
+191,MGMT
+105,"Michael Bublé"
+65,"Michael Jackson"
+268,"Michael Kiwanuka"
+295,"Michel Fugain"
+139,"Michel Sardou"
+676,"Midnight Oil"
+593,"Mike & The Mechanics"
+122,"Mike Oldfield"
+489,"Mink DeVille"
+690,Moby
+513,Motörhead
+561,"Mr. Mister"
+284,"Mr. Probz"
+183,Mud
+485,"Muddy Waters"
+21,"Mumford & Sons"
+8,Muse
+202,"Natasha Bedingfield"
+460,Nazareth
+187,"Neet Oét Lottum"
+360,"Neil Diamond"
+112,"Neil Young"
+534,Nena
+196,"New Order"
+144,"Nick & Simon"
+661,"Nick Cave & The Bad Seeds"
+211,Nickelback
+313,Nielson
+115,Nightwish
+702,"Nina Simone"
+390,Nirvana
+538,Nits
+657,"No Doubt"
+1,"Norah Jones"
+109,Normaal
+355,"Nothing But Thieves"
+218,Novastar
+649,Oasis
+274,"Of Monsters and Men"
+289,"One Direction"
+311,OneRepublic
+518,"Orchestral Manoeuvres In The Dark"
+626,"Otis Redding"
+175,OutKast
+159,"Owl City"
+614,"Ozzy Osbourne"
+59,P!nk
+370,"Panic! At The Disco"
+358,"Paolo Conte"
+293,"Paolo Nutini"
+240,"Party Animals"
+280,Passenger
+104,"Pat Benatar"
+666,"Patrick Bruel"
+500,"Patrick Hernandez"
+498,"Patti Smith"
+16,"Paul de Leeuw"
+288,"Paul Kalkbrenner"
+167,"Paul McCartney"
+461,"Paul Simon"
+653,"Paul Weller"
+618,"Paul Young"
+45,"Pearl Jam"
+705,"Percy Sledge"
+574,"Pet Shop Boys"
+468,"Peter Frampton"
+480,"Peter Gabriel"
+399,"Peter Maffay"
+63,"Peter Sarstedt"
+195,"Peter Schilling"
+298,"Pharrell Williams"
+174,"Phil Collins"
+548,"Philip Bailey"
+411,"Pink Floyd"
+602,Pixies
+685,Placebo
+125,"Plain White T's"
+648,Portishead
+528,Prince
+384,"Procol Harum"
+343,Q'65
+365,Queen
+62,"Queens of the Stone Age"
+606,Queensrÿche
+582,R.E.M.
+111,Racoon
+633,Radiohead
+349,"Rag'n'Bone Man"
+619,"Rage Against The Machine"
+725,"Ralph McTell"
+217,"Ram Jam"
+106,Rammstein
+474,Ramones
+123,"Ramses Shaffy"
+727,"Rare Earth"
+260,"Ray Charles"
+149,"Red Hot Chili Peppers"
+452,"Reinhard Mey"
+516,"REO Speedwagon"
+720,"Richard Harris"
+580,"Rick Astley"
+238,Rihanna
+255,"Road Band"
+373,"Rob De Nijs"
+40,"Robbie Williams"
+186,"Robert Cray"
+664,"Robert Miles"
+28,"Robert Plant"
+726,"Roberta Flack"
+292,"Robin Thicke"
+422,"Rod Stewart"
+451,"Roger Glover"
+212,"Ronan Keating"
+53,"Rowwen Hèze"
+591,Roxette
+469,"Roxy Music"
+239,"Roy Orbison"
+116,"Rufus Wainwright"
+572,Run–D.M.C.
+517,Rush
+346,"Ryuichi Sakamoto"
+647,Sade
+169,"Sam Cooke"
+308,"Sam Smith"
+201,"Sammy Davis Jr."
+31,"Sandy Coast"
+35,"Santa Esmeralda"
+92,Santana
+141,"Sarah Brightman"
+44,Saybia
+246,Scorpions
+712,"Scott McKenzie"
+58,Seal
+487,"Sex Pistols"
+381,"Shawn Mendes"
+721,"Shocking Blue"
+320,Sia
+395,"Simon & Garfunkel"
+213,"Simple Minds"
+210,"Simply Red"
+577,"Sinéad O'Connor"
+672,Skik
+655,"Skunk Anansie"
+444,Slade
+564,Slayer
+691,"Smash Mouth"
+631,SNAP!
+389,Snelle
+251,"Sniff 'n' The Tears"
+42,"Snow Patrol"
+198,"Snowy White"
+521,"Soft Cell"
+242,"Solomon Burke"
+645,Soundgarden
+172,"Spandau Ballet"
+662,"Spice Girls"
+377,"Spider Murphy Gang"
+69,Spinvis
+536,"Split Enz"
+60,"Status Quo"
+193,"Stealers Wheel"
+434,"Steely Dan"
+605,"Stef Bos"
+719,Steppenwolf
+61,Stereophonics
+464,"Steve Harley"
+440,"Steve Harley & Cockney Rebel"
+443,"Steve Miller Band"
+537,"Stevie Ray Vaughan"
+192,"Stevie Wonder"
+560,Sting
+624,"Stone Temple Pilots"
+231,Stromae
+445,Supertramp
+559,Survivor
+369,"Suzan & Freek"
+584,"Suzanne Vega"
+453,Sweet
+181,"System Of A Down"
+550,"Talk Talk"
+482,"Talking Heads"
+321,"Tame Impala"
+596,"Tanita Tikaram"
+148,Tavares
+309,"Taylor Swift"
+558,"Tears For Fears"
+607,"Temple Of The Dog"
+615,"Ten Sharp"
+14,"Ten Years After"
+103,"Tenacious D"
+515,"The Alan Parsons Project"
+644,"The Amazing Stroopwafels"
+699,"The Animals"
+604,"The B-52's"
+491,"The Babys"
+718,"The Band"
+98,"The Bangles"
+410,"The Beach Boys"
+114,"The Beatles"
+611,"The Black Crowes"
+107,"The Black Eyed Peas"
+247,"The Black Keys"
+549,"The Blue Nile"
+514,"The Blues Brothers"
+279,"The Boxer Rebellion"
+424,"The Buoys"
+703,"The Byrds"
+417,"The Cats"
+357,"The Chainsmokers"
+696,"The Chemical Brothers"
+507,"The Clash"
+299,"The Common Linnets"
+570,"The Communards"
+634,"The Cranberries"
+108,"The Cult"
+506,"The Cure"
+730,"The Dave Brubeck Quartet"
+432,"The Doobie Brothers"
+403,"The Doors"
+64,"The Dubliners"
+642,"The Fatal Flowers"
+90,"The Fray"
+32,"The Goo Goo Dolls"
+450,"The Hollies"
+522,"The Human League"
+641,"The Jackson 5"
+9,"The Killers"
+428,"The Kinks"
+704,"The Mamas & The Papas"
+479,"The Mark & Clark Band"
+713,"The Monkees"
+361,"The Moody Blues"
+73,"The Offspring"
+270,"The Opposites"
+592,"The Pogues"
+501,"The Pointer Sisters"
+494,"The Police"
+78,"The Proclaimers"
+628,"The Prodigy"
+701,"The Righteous Brothers"
+178,"The Rolling Stones"
+151,"The Scene"
+128,"The Script"
+583,"The Shadows"
+636,"The Smashing Pumpkins"
+554,"The Smiths"
+520,"The Stranglers"
+359,"The Sugarhill Gang"
+95,"The Temper Trap"
+99,"The Temptations"
+378,"The Teskey Brothers"
+539,"The The"
+342,"The Trammps"
+670,"The Verve"
+300,"The War On Drugs"
+679,"The Waterboys"
+120,"The Weather Girls"
+12,"The White Stripes"
+305,"The Who"
+658,Therapy?
+431,"Thin Lizzy"
+36,Tiësto
+706,"Tim Hardin"
+547,"Tina Turner"
+715,"Tom Jones"
+276,"Tom Odell"
+598,"Tom Petty"
+145,"Tom Petty and the Heartbreakers"
+473,"Tom Waits"
+362,"Tom Walker"
+392,"Tones and I"
+188,"Toontje Lager"
+265,"Tori Amos"
+495,TOTO
+587,"Tracy Chapman"
+168,Train
+594,"Traveling Wilburys"
+229,Triggerfinger
+609,"Tröckener Kecks"
+70,Twarres
+322,"Twenty One Pilots"
+302,Typhoon
+562,"U.S.A. For Africa"
+33,U2
+110,UB40
+544,Ultravox
+297,Underworld
+429,"Uriah Heep"
+638,Valensia
+220,"Van Dik Hout"
+497,"Van Halen"
+324,"Van Morrison"
+531,Vandenberg
+621,Vangelis
+82,"Veldhuis & Kemper"
+689,Venice
+629,Vitesse
+67,Volbeat
+314,"WALK THE MOON"
+376,Waylon
+386,Wham!
+221,"White Lies"
+578,Whitesnake
+271,"Whitney Houston"
+532,"Willie Nelson"
+318,"Wim Sonneveld"
+639,Wings
+130,"Within Temptation"
+160,Wolfmother
+170,"Womack & Womack"
+272,"Xavier Rudd"
+126,"Yann Tiersen"
+421,Yes
+267,"Youp van 't Hek"
+27,"Youssou N'Dour"
+402,"Yusuf / Cat Stevens"
+692,Zucchero
+437,"ZZ Top"
